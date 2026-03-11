@@ -1,58 +1,58 @@
-# Yaşar Forklift Ticaret - Yakında Hizmetinizdeyiz 🚜
+Yaşar Forklift Ticaret - Coming Soon Page 🚜
+This project is a high-performance, interactive, and modern "Coming Soon" landing page specifically designed for Yaşar Forklift Ticaret (forklift rental and pallet trading services).
+It features a sleek dark mode aesthetic, fluid animations, and professional design details.
 
-Bu proje, **Yaşar Forklift Ticaret** (forklift kiralama ve palet alım satım hizmetleri) için özel olarak tasarlanmış, yüksek performanslı, interaktif ve modern bir "Yakında (Coming Soon)" açılış sayfasıdır.
+✨ Features
+Cinematic Loader: A professional "garage door" opening animation that greets visitors.
 
-Karanlık tema (dark mode) estetiği, akıcı animasyonlar ve profesyonel detaylarla bezenmiştir.
+Custom 3D-Feel SVG Animations: A hand-crafted, dynamic forklift illustration featuring engine vibration, headlight beams, and a continuous lifting mechanism.
 
-## ✨ Özellikler
+Interactive Spotlight Effect: A dynamic radial light effect that follows the user's cursor (or touch on mobile), illuminating the dark background.
 
-- **Sinematik Yükleme Ekranı (Loader):** Ziyaretçiyi karşılayan, profesyonel bir "garaj kapısı" açılış animasyonu.
-- **Özel 3D Hissiyatlı SVG Animasyonları:** Motor titreşimi, far ışığı hüzmesi ve sürekli çalışan kaldırma mekanizması ile el yapımı, dinamik bir forklift illüstrasyonu.
-- **İnteraktif Işık Efekti (Spotlight):** Kullanıcının fare imlecini (ve mobilde dokunuşlarını) takip eden, karanlık arka planı aydınlatan dinamik radyal ışık efekti.
-- **Tam Duyarlı Tasarım (Responsive):** Ultra geniş masaüstü monitörlerden en küçük akıllı telefonlara kadar her ekran boyutunda kusursuz görünüm.
-- **Modern Teknoloji Yığını:** React 19, Vite, Tailwind CSS v4 ve Framer Motion ile inşa edilmiştir.
+Fully Responsive Design: A flawless experience across all screen sizes, from ultra-wide desktop monitors to the smallest smartphones.
 
-## 🛠 Kullanılan Teknolojiler
+Modern Tech Stack: Built with React 19, Vite, Tailwind CSS v4, and Framer Motion.
 
-- **Framework:** React 19 + Vite
-- **Stil (Styling):** Tailwind CSS v4
-- **Animasyonlar:** Framer Motion (`motion/react`)
-- **Dil:** TypeScript
+🛠 Tech Stack
+Framework: React 19 + Vite
 
-## 👨‍💻 Geliştirici
+Styling: Tailwind CSS v4
 
-**Geliştiren: [Bedir Önal](https://bedironal.com)**
+Animations: Framer Motion (motion/react)
 
-Bu proje, üst düzey web geliştirme standartlarına uygun profesyonel dokunuşlar içerir:
-- Temiz, bileşen tabanlı (component-based) kod mimarisi.
-- Framer Motion aracılığıyla `requestAnimationFrame` kullanılarak performansı optimize edilmiş animasyonlar.
-- Diğer geliştiricilerin keşfetmesi için tarayıcı konsoluna (F12) gizlenmiş şık geliştirici imzası.
+Language: TypeScript
 
-## 🚀 Kurulum ve Çalıştırma
+👨‍💻 Developer
+Developed by: Bedir Önal
 
-Bu projeyi yerel ortamınızda çalıştırmak için:
+This project incorporates professional touches aligned with top-tier web development standards:
 
-1. **Depoyu klonlayın:**
-   ```bash
-   git clone <repo-url>
-   ```
+Clean, component-based code architecture.
 
-2. **Gereksinimleri yükleyin:**
-   ```bash
-   npm install
-   ```
+Performance-optimized animations using requestAnimationFrame via Framer Motion.
 
-3. **Geliştirme sunucusunu başlatın:**
-   ```bash
-   npm run dev
-   ```
+A stylish developer signature hidden in the browser console (F12) for other developers to discover.
 
-4. **Canlıya almak (Production) için derleyin:**
-   ```bash
-   npm run build
-   ```
-   *(Bu komut, sunucuya yüklenecek olan optimize edilmiş dosyaları `dist` klasöründe oluşturur.)*
+🚀 Installation and Setup
+To run this project in your local environment:
 
-## 📄 Lisans
+Clone the repository:
 
-&copy; 2026 Yaşar Forklift Ticaret. Tüm hakları saklıdır.
+Bash
+git clone <repo-url>
+Install dependencies:
+
+Bash
+npm install
+Start the development server:
+
+Bash
+npm run dev
+Build for production:
+
+Bash
+npm run build
+(This command generates the optimized files in the dist folder, ready for server deployment.)
+
+📄 License
+© 2026 Yaşar Forklift Ticaret. All rights reserved.
